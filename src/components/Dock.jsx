@@ -3,8 +3,10 @@ import gsap from "gsap";
 import { dockApps } from "#constants";
 import { Tooltip } from "react-tooltip"
 import {useGSAP} from "@gsap/react";
+import useWindowStore from "#store/window.js";
 
 const Dock = () => {
+    const { openWindow, closeWindow, windows } = useWindowStore();
     const dockRef = useRef(null);
 
     useGSAP(() => { // almost exactly the same as the animate for the welcome
@@ -57,7 +59,20 @@ const Dock = () => {
     }, []);
 
     const toggleApp = (app) => {
-        // open window logic goes here later
+        if(!app.canOpen) return;
+
+        const window = windows[app.id];
+
+        if (!window) {
+            console.error(`Windows not found for app: ${app.id}`);
+            return;
+        }
+
+        if(window.isOpen) {
+            closeWindow(app.id);
+        } else {
+            openWindow(app.id);
+        }
     };
 
     return (
