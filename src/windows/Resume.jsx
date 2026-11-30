@@ -1,8 +1,17 @@
-import React from 'react'
+import React from "react";
+import WindowWrapper from "#hoc/windowWrapper.jsx";
+import WindowControls from "#components/WindowControls.jsx";
 
 const Resume = () => {
     return (
-        <div>Resume</div>
+        <>
+        <div id="window-header">
+            <WindowControls target="resume" />
+        </div>
+    </>
     )
 }
-export default Resume
+
+const ResumeWindow = WindowWrapper(Resume, "resume");
+
+export default ResumeWindow;

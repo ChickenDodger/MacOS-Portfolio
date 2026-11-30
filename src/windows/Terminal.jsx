@@ -25,7 +25,7 @@ const Terminal = () => {
 
                 <ul className="content">
                     {techStack.map(({ category, items }) => (
-                        <li id={category} className="flex items-center">
+                        <li key={category} id={category} className="flex items-center">
                             <Check className="check" size={20} />
                             <h3>{category}</h3>
                             <ul>

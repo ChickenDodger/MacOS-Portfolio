@@ -1,16 +1,20 @@
 import dayjs from "dayjs";
 import { navIcons, navLinks } from "#constants/index.js";
+import useWindowStore from "#store/window.js";
 
 
 const Navbar = () => {
-    return <nav>
+    const { openWindow } = useWindowStore(); // temp until I add finder later
+
+    return (
+    <nav>
         <div>
             <img src="/images/logo.svg" alt="logo" />
             <p className="font-bold">Steph's Portfolio</p>
 
             <ul>
-                {navLinks.map(({ id, name }) => (
-                    <li key={id}>
+                {navLinks.map(({ id, name, type }) => (
+                    <li key={id} onClick={() => openWindow(type)}>
                         <p>{name}</p>
                     </li>
                 ))}
@@ -31,6 +35,7 @@ const Navbar = () => {
                 </time>
             </div>
     </nav>
+    );
 }
 
 export default Navbar
