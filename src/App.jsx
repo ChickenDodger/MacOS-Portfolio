@@ -3,7 +3,7 @@ import gsap from "gsap";
 import { Draggable } from "gsap/Draggable";
 
 import { Navbar, Welcome, Dock } from "#components/index.js";
-import { Terminal } from "#windows/index.js";
+import { Terminal, Safari } from "#windows/index.js";
 
 gsap.registerPlugin(Draggable);
 
@@ -15,6 +15,7 @@ const App = () => {
            <Dock />
 
            <Terminal />
+           <Safari />
        </main>
     )
 }
