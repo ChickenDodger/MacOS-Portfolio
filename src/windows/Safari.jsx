@@ -1,11 +1,25 @@
 import React from "react";
 import { WindowControls } from "#components";
+import WindowWrapper from "#hoc/windowWrapper.jsx";
+import { PanelLeft, ChevronLeft, ChevronRight } from "lucide-react";
 
 const Safari = () => {
-    return <>
+    return (
+        <>
         <div id="window-header">
-            <WindowControls />
+            <WindowControls target="safari" />
+
+            <PanelLeft className="ml-10 icon" />
+
+            <div className="flex items-center gap-1 ml-5">
+                <ChevronLeft className="icon" />
+                <ChevronRight className="icon" />
+            </div>
         </div>
-    </>;
-}
-export default Safari
+    </>
+    );
+};
+
+const SafariWindow = WindowWrapper(Safari, "safari");
+
+export default SafariWindow;
