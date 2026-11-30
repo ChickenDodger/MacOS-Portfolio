@@ -1,4 +1,4 @@
-import React, {useRef} from 'react'
+import React, {useLayoutEffect, useRef} from 'react'
 import useWindowStore from "#store/window.js";
 import {useGSAP} from "@gsap/react";
 
@@ -11,7 +11,15 @@ const WindowWrapper = (Component, windowKey) => {
         useGSAP(() => {
             const el = ref.current;
             if (!el || !isOpen) return;
-        }, [isOpen])
+
+            el.style.display = "block"; // if it is there, style should be block
+        }, [isOpen]);
+
+        useLayoutEffect(() => {
+            const el = ref.current;
+            if (!el) return;
+            el.style.display = isOpen ? 'block' : 'none';
+        }, [isOpen]);
 
         return <section id={windowKey} ref={ref} style={{zIndex}} className="absolute"
         >
