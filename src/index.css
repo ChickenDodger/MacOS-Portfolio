@@ -105,11 +105,11 @@ body {
       @apply size-3.5 rounded-full bg-[#ff6157] cursor-pointer;
     }
 
-    .minimize {
+    .minimise {
       @apply size-3.5 rounded-full bg-[#ffc030];
     }
 
-    .maximize {
+    .maximise {
       @apply size-3.5 rounded-full bg-[#2acb42];
     }
   }
