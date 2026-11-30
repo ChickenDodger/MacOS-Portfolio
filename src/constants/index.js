@@ -44,7 +44,7 @@ const dockApps = [
     },
     {
         id: "safari",
-        name: "Articles", // was "Safari"
+        name: "Qualifications", // was "Safari"
         icon: "safari.png",
         canOpen: true,
     },
@@ -77,25 +77,25 @@ const dockApps = [
 const blogPosts = [
     {
         id: 1,
-        date: "Sep 2, 2025",
+        date: "July-Nov, 2026",
         title:
-            "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
-        image: "/images/blog1.png",
-        link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+            "CFG Fullstack Technical Degree",
+        image: "/images/Black-Code-First-Girls-Logo-Transparent-768x768.png",
+        link: "https://codefirstgirls.com/",
     },
     {
         id: 2,
-        date: "Aug 28, 2025",
-        title: "The Ultimate Guide to Mastering Three.js for 3D Development",
-        image: "/images/blog2.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+        date: "Sep-Jan, 2025-26",
+        title: "NCFE Level 3 Certificate in Coding Practices",
+        image: "/images/NCFE Smaller.png",
+        link: "https://www.learningcurvegroup.co.uk/courses/level-3-course-in-coding-practices/",
     },
     {
         id: 3,
-        date: "Aug 15, 2025",
-        title: "The Ultimate Guide to Mastering GSAP Animations",
-        image: "/images/blog3.png",
-        link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+        date: "Sep, 2025",
+        title: "Foundations in Software Testing & Computer Science",
+        image: "/images/Leeds_logo-1531906832.png",
+        link: "https://www.leeds.ac.uk/clickstart",
     },
 ];
 
